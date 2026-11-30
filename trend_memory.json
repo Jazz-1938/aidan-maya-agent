@@ -1,46 +1,4 @@
 {
- "AI safety in mental-health-adjacent systems": {
-  "stream": "maya",
-  "last_seen": "2026-09-30",
-  "seen_dates": [
-   "2026-09-30"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "КРИТИЧНО"
-  ],
-  "notes": [
-   "Papers #11, #39 expose concrete failure modes in emotional AI: need safety gates and escalation protocols"
-  ]
- },
- "Multi-agent orchestration for specialized domains": {
-  "stream": "aidan",
-  "last_seen": "2026-09-30",
-  "seen_dates": [
-   "2026-09-30"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "СРЕДНИЙ"
-  ],
-  "notes": [
-   "Papers #7, #20 show multi-agent team scaling is task-dependent; relevance unclear without BIM-specific benchmarks"
-  ]
- },
- "Costs & inference speedup for edge/resource-constrained models": {
-  "stream": "aidan",
-  "last_seen": "2026-09-30",
-  "seen_dates": [
-   "2026-09-30"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "СРЕДНИЙ"
-  ],
-  "notes": [
-   "Paper #2 (neurosymbolic routing) is relevant if AIDAN moves to edge deployment; currently unclear if this is on roadmap"
-  ]
- },
  "Agent Harnesses & Verification": {
   "stream": "aidan",
   "last_seen": "2026-10-02",
@@ -1265,7 +1223,7 @@
   "seen_dates": [
    "2026-10-30"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1279,7 +1237,7 @@
   "seen_dates": [
    "2026-10-30"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1293,7 +1251,7 @@
   "seen_dates": [
    "2026-10-30"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "КРИТИЧНО"
   ],
@@ -1307,7 +1265,7 @@
   "seen_dates": [
    "2026-10-30"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "КРИТИЧНО"
   ],
@@ -2013,6 +1971,34 @@
   ],
   "notes": [
    "Даже frontier models пропускают 50% подлых багов — нужна комбо формальной валидации для pyRevit"
+  ]
+ },
+ "Model optimization for domain-specific tasks": {
+  "stream": "aidan",
+  "last_seen": "2026-11-30",
+  "seen_dates": [
+   "2026-11-30"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "AutoFA shows potential for cheaper, faster BIM-AI without full retraining"
+  ]
+ },
+ "Evidence-grounding for AI wellbeing claims": {
+  "stream": "maya",
+  "last_seen": "2026-11-30",
+  "seen_dates": [
+   "2026-11-30"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "The Prediction Revolution may provide methodological framework for validating mindfulness outcomes with AI"
   ]
  }
 }
