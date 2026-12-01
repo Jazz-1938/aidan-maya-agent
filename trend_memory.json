@@ -2000,5 +2000,75 @@
   "notes": [
    "The Prediction Revolution may provide methodological framework for validating mindfulness outcomes with AI"
   ]
+ },
+ "agentic-security": {
+  "stream": "aidan",
+  "last_seen": "2026-12-01",
+  "seen_dates": [
+   "2026-12-01"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "TRIDENT и связанные паттерны защиты от prompt injection критичны для Revit AI коммерциализации"
+  ]
+ },
+ "agent-data-integration": {
+  "stream": "aidan",
+  "last_seen": "2026-12-01",
+  "seen_dates": [
+   "2026-12-01"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "NVIDIA архитектуры показывают best practices для масштабирования Graph-RAG + tool calling"
+  ]
+ },
+ "agent-memory-consistency": {
+  "stream": "aidan",
+  "last_seen": "2026-12-01",
+  "seen_dates": [
+   "2026-12-01"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "версионирование и инвалидация памяти при обновлении данных — ближайшая тактическая задача"
+  ]
+ },
+ "wellness-ai-safety": {
+  "stream": "maya",
+  "last_seen": "2026-12-01",
+  "seen_dates": [
+   "2026-12-01"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "trustworthiness в health-adjacent контексте требует многоуровневой проверки ответов, не только accuracy"
+  ]
+ },
+ "revit-ai-competitive-window": {
+  "stream": "aidan",
+  "last_seen": "2026-12-01",
+  "seen_dates": [
+   "2026-12-01"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "US конкурент уже монетизирует; нужна security-first коммерческая версия в Q1 2027"
+  ]
  }
 }
