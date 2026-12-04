@@ -1,32 +1,4 @@
 {
- "Agent verification & outcome validation": {
-  "stream": "aidan",
-  "last_seen": "2026-10-04",
-  "seen_dates": [
-   "2026-10-04"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "Critical for orchestration layer and AI-Revit automation reliability"
-  ]
- },
- "Agent memory & state integrity": {
-  "stream": "maya",
-  "last_seen": "2026-10-04",
-  "seen_dates": [
-   "2026-10-04"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "User safety issue: companion must accurately track user state for mental health context"
-  ]
- },
  "System-1 decision models": {
   "stream": "aidan",
   "last_seen": "2026-10-05",
@@ -1971,6 +1943,104 @@
   ],
   "notes": [
    "Berkeley research validates multi-dimensional well-being model; opportunity to ground MAYA in peer-reviewed science vs hype"
+  ]
+ },
+ "Local LLMs cost reduction": {
+  "stream": "aidan",
+  "last_seen": "2026-12-04",
+  "seen_dates": [
+   "2026-12-04"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Qwen 4, 1B-3B models moving from research to production; API costs vs on-device cost gap widening"
+  ]
+ },
+ "MCP as standard agentic protocol": {
+  "stream": "aidan",
+  "last_seen": "2026-12-04",
+  "seen_dates": [
+   "2026-12-04"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "EvidenceTree, multiple agent frameworks converging on MCP; auditability becoming requirement"
+  ]
+ },
+ "LLM hallucination in health contexts": {
+  "stream": "maya",
+  "last_seen": "2026-12-04",
+  "seen_dates": [
+   "2026-12-04"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "КРИТИЧНО"
+  ],
+  "notes": [
+   "Models confabulate medical facts; direct harm risk for mental-health-adjacent apps; mitigation urgent"
+  ]
+ },
+ "Localized guardrails over universal policies": {
+  "stream": "maya",
+  "last_seen": "2026-12-04",
+  "seen_dates": [
+   "2026-12-04"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "One-size-fits-all safety fails; culture, language, context matter for mindfulness apps"
+  ]
+ },
+ "Multimodal retrieval for documents": {
+  "stream": "aidan",
+  "last_seen": "2026-12-04",
+  "seen_dates": [
+   "2026-12-04"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "Nemotron, visual search improving; useful for scan-to-BIM, spec search over time"
+  ]
+ },
+ "AEC market consolidation signal": {
+  "stream": "aidan",
+  "last_seen": "2026-12-04",
+  "seen_dates": [
+   "2026-12-04"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "Bentley-backed accelerator indicates investor interest; watch for competitive moves"
+  ]
+ },
+ "Data privacy in model adaptation": {
+  "stream": "maya",
+  "last_seen": "2026-12-04",
+  "seen_dates": [
+   "2026-12-04"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Teacher Replay auditing; if personalizing on user data, need transparent audit + consent"
   ]
  }
 }
