@@ -1,60 +1,4 @@
 {
- "Revit AI automation": {
-  "stream": "aidan",
-  "last_seen": "2026-10-06",
-  "seen_dates": [
-   "2026-10-06"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "КРИТИЧНО"
-  ],
-  "notes": [
-   "BIMlogiq Argus уже на рынке — конкурент опередил; AIDAN Revit AI срочно нужно ускорить"
-  ]
- },
- "QA/QC + traceability": {
-  "stream": "aidan",
-  "last_seen": "2026-10-06",
-  "seen_dates": [
-   "2026-10-06"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "Structured AI демонстрирует рынок требует связи 2D<->3D; входит в roadmap AIDAN"
-  ]
- },
- "LLM localization": {
-  "stream": "maya",
-  "last_seen": "2026-10-06",
-  "seen_dates": [
-   "2026-10-06"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "СРЕДНИЙ"
-  ],
-  "notes": [
-   "Falcon-Emirati показывает важность культурной, а не просто языковой адаптации; полезно для русского контекста"
-  ]
- },
- "Digital twins + operations": {
-  "stream": "aidan",
-  "last_seen": "2026-10-06",
-  "seen_dates": [
-   "2026-10-06"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "СРЕДНИЙ"
-  ],
-  "notes": [
-   "Cupix движется в lifecycle management; AIDAN должен готовиться к этому тренду, но это будущее"
-  ]
- },
  "Revit AI + QA/QC Integration": {
   "stream": "aidan",
   "last_seen": "2026-10-07",
@@ -1055,7 +999,7 @@
   "seen_dates": [
    "2026-11-05"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1069,7 +1013,7 @@
   "seen_dates": [
    "2026-11-05"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "КРИТИЧНО"
   ],
@@ -1083,7 +1027,7 @@
   "seen_dates": [
    "2026-11-05"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1097,7 +1041,7 @@
   "seen_dates": [
    "2026-11-05"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1111,7 +1055,7 @@
   "seen_dates": [
    "2026-11-05"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
