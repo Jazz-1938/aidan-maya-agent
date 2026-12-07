@@ -1,88 +1,4 @@
 {
- "Revit AI + QA/QC Integration": {
-  "stream": "aidan",
-  "last_seen": "2026-10-07",
-  "seen_dates": [
-   "2026-10-07"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "КРИТИЧНО"
-  ],
-  "notes": [
-   "Pirros уже в production; конкурентное давление на Revit AI roadmap AIDAN"
-  ]
- },
- "AI Orchestration & Workflow Planning": {
-  "stream": "aidan",
-  "last_seen": "2026-10-07",
-  "seen_dates": [
-   "2026-10-07"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "TopoPlanner & agent frameworks; relevant для clash detection & BIM automation layer"
-  ]
- },
- "LLM Safety & Role Internalization": {
-  "stream": "maya",
-  "last_seen": "2026-10-07",
-  "seen_dates": [
-   "2026-10-07"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "SSRFT для mental-health AI; критично для user safety в vulnerable population"
-  ]
- },
- "Agent Memory Reliability": {
-  "stream": "both",
-  "last_seen": "2026-10-07",
-  "seen_dates": [
-   "2026-10-07"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "Risks of partial-overlap retrieval; AIDAN (BIM context preservation) и MAYA (user context) оба уязвимы"
-  ]
- },
- "Expert Verification in AI Content": {
-  "stream": "maya",
-  "last_seen": "2026-10-07",
-  "seen_dates": [
-   "2026-10-07"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "Study shows pre-verification reduces equity gaps; applicable к MAYA mindfulness content"
-  ]
- },
- "Vision AI for AEC": {
-  "stream": "aidan",
-  "last_seen": "2026-10-07",
-  "seen_dates": [
-   "2026-10-07"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "СРЕДНИЙ"
-  ],
-  "notes": [
-   "Buildcheck $12M signals investor interest; tangential но monitoring useful"
-  ]
- },
  "Multi-agent orchestration": {
   "stream": "aidan",
   "last_seen": "2026-10-08",
@@ -1069,7 +985,7 @@
   "seen_dates": [
    "2026-11-06"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1083,7 +999,7 @@
   "seen_dates": [
    "2026-11-06"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "КРИТИЧНО"
   ],
@@ -1097,7 +1013,7 @@
   "seen_dates": [
    "2026-11-06"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
@@ -1111,7 +1027,7 @@
   "seen_dates": [
    "2026-11-06"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
@@ -1932,6 +1848,90 @@
   ],
   "notes": [
    "Ash model; watch for scan-to-BIM roadmap intersection"
+  ]
+ },
+ "Open-source BIM alternatives": {
+  "stream": "aidan",
+  "last_seen": "2026-12-07",
+  "seen_dates": [
+   "2026-12-07"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "That Open Company браузерный stack угрожает монополии Revit. Нужна интеграция или конкурентный ответ."
+  ]
+ },
+ "Self-improving LLM agents (SWO, CoEvo)": {
+  "stream": "aidan",
+  "last_seen": "2026-12-07",
+  "seen_dates": [
+   "2026-12-07"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Структурированная оптимизация workflow-ов становится инженерной необходимостью. Снижает cost of engineering."
+  ]
+ },
+ "Implicit state adaptation in companions": {
+  "stream": "maya",
+  "last_seen": "2026-12-07",
+  "seen_dates": [
+   "2026-12-07"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "КРИТИЧНО"
+  ],
+  "notes": [
+   "Персональные ассистенты ломаются при косвенных изменениях контекста. Для mindfulness-companion это safety-critical."
+  ]
+ },
+ "LLM reliability in high-stakes decisions": {
+  "stream": "maya",
+  "last_seen": "2026-12-07",
+  "seen_dates": [
+   "2026-12-07"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "LLM-ы переоценивают уверенность в клинических/wellbeing-сценариях. Guardrails и safety-audits обязательны."
+  ]
+ },
+ "MCP/pyRevit ecosystem maturity": {
+  "stream": "aidan",
+  "last_seen": "2026-12-07",
+  "seen_dates": [
+   "2026-12-07"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Конкурент (US Revit-AI стартап) монетизирует. Timing критичен для AIDAN Revit AI."
+  ]
+ },
+ "Agent memory and persistence": {
+  "stream": "both",
+  "last_seen": "2026-12-07",
+  "seen_dates": [
+   "2026-12-07"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "Как агенты сохраняют и забывают информацию — стратегично для personalization и compliance."
   ]
  }
 }
