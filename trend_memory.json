@@ -1,46 +1,4 @@
 {
- "Multi-agent orchestration": {
-  "stream": "aidan",
-  "last_seen": "2026-10-08",
-  "seen_dates": [
-   "2026-10-08"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "СРЕДНИЙ"
-  ],
-  "notes": [
-   "DeOrch и LOGIC показывают pattern; ждём production implementations"
-  ]
- },
- "LLM memory safety (sycophancy, speculation)": {
-  "stream": "maya",
-  "last_seen": "2026-10-08",
-  "seen_dates": [
-   "2026-10-08"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "AgentMemGate + memory-gate defenses — прямо в MAYA roadmap безопасности"
-  ]
- },
- "Agent evaluation standards": {
-  "stream": "aidan",
-  "last_seen": "2026-10-08",
-  "seen_dates": [
-   "2026-10-08"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "НИЗКИЙ"
-  ],
-  "notes": [
-   "EIO-Agents [37] — интересно для compliance, но рано для AIDAN pre-production"
-  ]
- },
  "LLM agent safety & narrative jailbreaks": {
   "stream": "maya",
   "last_seen": "2026-10-09",
@@ -1041,7 +999,7 @@
   "seen_dates": [
    "2026-11-07"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1055,7 +1013,7 @@
   "seen_dates": [
    "2026-11-07"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
@@ -1932,6 +1890,76 @@
   ],
   "notes": [
    "Как агенты сохраняют и забывают информацию — стратегично для personalization и compliance."
+  ]
+ },
+ "AI-native BIM vs cloud-native Revit alternatives": {
+  "stream": "aidan",
+  "last_seen": "2026-12-08",
+  "seen_dates": [
+   "2026-12-08"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Snaptrude pivot показывает, что рынок выбирает AI-integration-in-existing-tools вместо переработки интерфейса. Валидирует стратегию Revit AI + pyRevit."
+  ]
+ },
+ "Autonomous agents in construction automation (MEP)": {
+  "stream": "aidan",
+  "last_seen": "2026-12-08",
+  "seen_dates": [
+   "2026-12-08"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Венчур финансирует агентов для MEP. Clash detection + orchestration должны быть MEP-ready. Нужна technical assessment конкурентов."
+  ]
+ },
+ "Portfolio-level AI analytics and digital twins": {
+  "stream": "aidan",
+  "last_seen": "2026-12-08",
+  "seen_dates": [
+   "2026-12-08"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "Buildots показывает требование масштабирования BIM-analytics к портфелю. Информирует roadmap для digital twins."
+  ]
+ },
+ "Hope and action as wellbeing infrastructure": {
+  "stream": "maya",
+  "last_seen": "2026-12-08",
+  "seen_dates": [
+   "2026-12-08"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "Research подтверждает: mindfulness + практический action-plan может быть сильнее чем медитация alone. Возможный путь для differentiation."
+  ]
+ },
+ "Safe attachment and consistency in AI companions": {
+  "stream": "maya",
+  "last_seen": "2026-12-08",
+  "seen_dates": [
+   "2026-12-08"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "Franco research показывает важность consistent, non-judgmental presence. Информирует design companion и долгосрочные features (memory, personality coherence)."
   ]
  }
 }
