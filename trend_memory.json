@@ -1,60 +1,4 @@
 {
- "LLM agent safety & narrative jailbreaks": {
-  "stream": "maya",
-  "last_seen": "2026-10-09",
-  "seen_dates": [
-   "2026-10-09"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "90%+ success rate on refusal bypass via narrative wrappers; MAYA users are vulnerable; need defense before scaling"
-  ]
- },
- "Persistent memory in AI companions": {
-  "stream": "maya",
-  "last_seen": "2026-10-09",
-  "seen_dates": [
-   "2026-10-09"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "СРЕДНИЙ"
-  ],
-  "notes": [
-   "Risk of context leakage and sycophancy; MAYA roadmap includes 'mindful OS' with memory — must design governance now"
-  ]
- },
- "Human-centered AI ethics (ambiguity acceptance)": {
-  "stream": "maya",
-  "last_seen": "2026-10-09",
-  "seen_dates": [
-   "2026-10-09"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "СРЕДНИЙ"
-  ],
-  "notes": [
-   "Mental health is inherently ambiguous; no single ground truth; MAYA must embrace this, not force labels"
-  ]
- },
- "Agentic planning & tool orchestration (generic)": {
-  "stream": "aidan",
-  "last_seen": "2026-10-09",
-  "seen_dates": [
-   "2026-10-09"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "НИЗКИЙ"
-  ],
-  "notes": [
-   "Much academic work on agent planning, but no BIM-specific signal; not actionable for AIDAN roadmap yet"
-  ]
- },
  "GPU infrastructure cost optimization": {
   "stream": "aidan",
   "last_seen": "2026-10-10",
@@ -1960,6 +1904,76 @@
   ],
   "notes": [
    "Franco research показывает важность consistent, non-judgmental presence. Информирует design companion и долгосрочные features (memory, personality coherence)."
+  ]
+ },
+ "Generative design for AEC": {
+  "stream": "aidan",
+  "last_seen": "2026-12-09",
+  "seen_dates": [
+   "2026-12-09"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Chaos/Finch entry signals market validation; competitive move urgent."
+  ]
+ },
+ "Stateful AI agents & persistent memory": {
+  "stream": "maya",
+  "last_seen": "2026-12-09",
+  "seen_dates": [
+   "2026-12-09"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "CUGA pattern useful for retention; retention is next MAYA lever after launch."
+  ]
+ },
+ "LLM safety in health/wellness contexts": {
+  "stream": "maya",
+  "last_seen": "2026-12-09",
+  "seen_dates": [
+   "2026-12-09"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "КРИТИЧНО"
+  ],
+  "notes": [
+   "Trustworthy LLMs healthcare benchmark directly applicable to mindfulness; anti-sycophancy + grounding critical."
+  ]
+ },
+ "Agentic AI testing frameworks": {
+  "stream": "maya",
+  "last_seen": "2026-12-09",
+  "seen_dates": [
+   "2026-12-09"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Checklist of 110 tests covers stateful agent safety risks; regression suite needed pre-scale."
+  ]
+ },
+ "AI workflow automation in AEC": {
+  "stream": "aidan",
+  "last_seen": "2026-12-09",
+  "seen_dates": [
+   "2026-12-09"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Alice Agent + Revit AI market both moving; orchestration layer & human approval UX key differentiator."
   ]
  }
 }
