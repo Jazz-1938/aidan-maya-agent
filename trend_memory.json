@@ -1,46 +1,4 @@
 {
- "GPU infrastructure cost optimization": {
-  "stream": "aidan",
-  "last_seen": "2026-10-10",
-  "seen_dates": [
-   "2026-10-10"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "cluster scheduling directly reduces AWS spend for RAG/AI ops"
-  ]
- },
- "AI safety & refusal reliability": {
-  "stream": "maya",
-  "last_seen": "2026-10-10",
-  "seen_dates": [
-   "2026-10-10"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "КРИТИЧНО"
-  ],
-  "notes": [
-   "mental-health companion must have reliable safety checks; built-in model refusals are insufficient"
-  ]
- },
- "emotional personalization in AI companions": {
-  "stream": "maya",
-  "last_seen": "2026-10-10",
-  "seen_dates": [
-   "2026-10-10"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "СРЕДНИЙ"
-  ],
-  "notes": [
-   "social bonding research suggests trust-based adaptation improves wellbeing outcomes"
-  ]
- },
  "Revit deep integration": {
   "stream": "aidan",
   "last_seen": "2026-10-11",
@@ -971,7 +929,7 @@
   "seen_dates": [
    "2026-11-09"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -985,7 +943,7 @@
   "seen_dates": [
    "2026-11-09"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -999,7 +957,7 @@
   "seen_dates": [
    "2026-11-09"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
@@ -1013,7 +971,7 @@
   "seen_dates": [
    "2026-11-09"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
@@ -1974,6 +1932,90 @@
   ],
   "notes": [
    "Alice Agent + Revit AI market both moving; orchestration layer & human approval UX key differentiator."
+  ]
+ },
+ "Local MoE inference on edge": {
+  "stream": "aidan",
+  "last_seen": "2026-12-10",
+  "seen_dates": [
+   "2026-12-10"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Myla enables cheap local LLM inference on old hardware; direct cost reduction for Revit AI and cloud-free deployments"
+  ]
+ },
+ "Open-source model fine-tuning (DeepSeek, Qwen)": {
+  "stream": "aidan",
+  "last_seen": "2026-12-10",
+  "seen_dates": [
+   "2026-12-10"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Cost and speed advantage vs API; Chinese models competitive for BIM domain; fit with Kazakhstan/Central Asia region"
+  ]
+ },
+ "Long-context inference optimization (HiDraft)": {
+  "stream": "aidan",
+  "last_seen": "2026-12-10",
+  "seen_dates": [
+   "2026-12-10"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "Maintains speed on 256K+ token contexts; applicable to Graph-RAG and large IFC analysis"
+  ]
+ },
+ "AI agent safety / red-teaming (DecodingTrust-Lab)": {
+  "stream": "maya",
+  "last_seen": "2026-12-10",
+  "seen_dates": [
+   "2026-12-10"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Mental-health adjacent; must validate safety before scaling; systematic risk taxonomy required"
+  ]
+ },
+ "Robust speech recognition (DeepMind)": {
+  "stream": "maya",
+  "last_seen": "2026-12-10",
+  "seen_dates": [
+   "2026-12-10"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "Foundation for voice-first companion; test on Russian and noisy real-world conditions"
+  ]
+ },
+ "Agent memory management (post-graph-rag)": {
+  "stream": "aidan",
+  "last_seen": "2026-12-10",
+  "seen_dates": [
+   "2026-12-10"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "Applicable to digital twins and long-lived workflows; prevents stale / conflicting state"
   ]
  }
 }
