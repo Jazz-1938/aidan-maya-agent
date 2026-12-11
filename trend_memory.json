@@ -1,32 +1,4 @@
 {
- "Revit deep integration": {
-  "stream": "aidan",
-  "last_seen": "2026-10-11",
-  "seen_dates": [
-   "2026-10-11"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "IES Sync запуск подтверждает спрос на встроенные коннекторы в Revit; AIDAN Revit AI находится на волне"
-  ]
- },
- "Enterprise consolidation in AEC infra": {
-  "stream": "aidan",
-  "last_seen": "2026-10-11",
-  "seen_dates": [
-   "2026-10-11"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "СРЕДНИЙ"
-  ],
-  "notes": [
-   "Hexagon-Rocscience merge: следить за IFC/OpenBIM позицией"
-  ]
- },
  "Agent orchestration & routing": {
   "stream": "aidan",
   "last_seen": "2026-10-13",
@@ -985,7 +957,7 @@
   "seen_dates": [
    "2026-11-10"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -999,7 +971,7 @@
   "seen_dates": [
    "2026-11-10"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
@@ -1013,7 +985,7 @@
   "seen_dates": [
    "2026-11-10"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1027,7 +999,7 @@
   "seen_dates": [
    "2026-11-10"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1041,7 +1013,7 @@
   "seen_dates": [
    "2026-11-10"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
