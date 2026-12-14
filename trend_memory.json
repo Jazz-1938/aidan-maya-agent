@@ -1,74 +1,4 @@
 {
- "on-device LLM": {
-  "stream": "aidan",
-  "last_seen": "2026-10-14",
-  "seen_dates": [
-   "2026-10-14"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "LFM2.5 и Gemma для приватных вычислений укрепляют тренд; AIDAN должна план для локальной обработки BIM-данных"
-  ]
- },
- "open-source AI models": {
-  "stream": "aidan",
-  "last_seen": "2026-10-14",
-  "seen_dates": [
-   "2026-10-14"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "Liquid AI, open Gemma, NVIDIA open-sourcing указывают на дешевление; актуально для cost-efficiency в AIDAN"
-  ]
- },
- "AI companion safety": {
-  "stream": "maya",
-  "last_seen": "2026-10-14",
-  "seen_dates": [
-   "2026-10-14"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "КРИТИЧНО"
-  ],
-  "notes": [
-   "Berkeley статья показывает реальный риск зависимости от AI; MAYA must design for psychological safety, не только technical"
-  ]
- },
- "Gemini 4 Argon adoption": {
-  "stream": "aidan",
-  "last_seen": "2026-10-14",
-  "seen_dates": [
-   "2026-10-14"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "новая версия для сложных инженерных задач; нужен быстрый тест на BIM use-cases"
-  ]
- },
- "mental health AI boundaries": {
-  "stream": "maya",
-  "last_seen": "2026-10-14",
-  "seen_dates": [
-   "2026-10-14"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "КРИТИЧНО"
-  ],
-  "notes": [
-   "какие guardrails нужны для mindfulness companion, чтобы не подменять живой контакт; требует research + user testing"
-  ]
- },
  "Agent-native architectures (Motif vs traditional BIM)": {
   "stream": "aidan",
   "last_seen": "2026-10-15",
@@ -1013,7 +943,7 @@
   "seen_dates": [
    "2026-11-13"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1027,7 +957,7 @@
   "seen_dates": [
    "2026-11-13"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1041,7 +971,7 @@
   "seen_dates": [
    "2026-11-13"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
@@ -1055,7 +985,7 @@
   "seen_dates": [
    "2026-11-13"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "НИЗКИЙ"
   ],
@@ -1918,6 +1848,104 @@
   ],
   "notes": [
    "Applicable to digital twins and long-lived workflows; prevents stale / conflicting state"
+  ]
+ },
+ "RAG source verification": {
+  "stream": "aidan",
+  "last_seen": "2026-12-14",
+  "seen_dates": [
+   "2026-12-14"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Critical for compliance checking; correct answer ≠ correct citation. Test on IFC norms."
+  ]
+ },
+ "AI agent safety in tool execution": {
+  "stream": "aidan",
+  "last_seen": "2026-12-14",
+  "seen_dates": [
+   "2026-12-14"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "ToolVisor pattern; enables safe Revit AI testing without real side effects."
+  ]
+ },
+ "Omnimodal memory for companions": {
+  "stream": "maya",
+  "last_seen": "2026-12-14",
+  "seen_dates": [
+   "2026-12-14"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Long-term user context (audio+text+emotional) needed for personalization; ensure privacy/opt-out."
+  ]
+ },
+ "OOD detection in mental health": {
+  "stream": "maya",
+  "last_seen": "2026-12-14",
+  "seen_dates": [
+   "2026-12-14"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Safety critical; model must flag when user is outside training distribution and risk unreliable advice."
+  ]
+ },
+ "Governance + progressive autonomy": {
+  "stream": "maya",
+  "last_seen": "2026-12-14",
+  "seen_dates": [
+   "2026-12-14"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "AI autonomy tied to continuous approval + quality monitoring; prevents drift into harmful behavior."
+  ]
+ },
+ "AI agent tool-reuse heuristics": {
+  "stream": "aidan",
+  "last_seen": "2026-12-14",
+  "seen_dates": [
+   "2026-12-14"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "When to invest in reusable tool vs one-off task; affects automation layer efficiency."
+  ]
+ },
+ "Revit AI competitive moves": {
+  "stream": "aidan",
+  "last_seen": "2026-12-14",
+  "seen_dates": [
+   "2026-12-14"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "US competitor monetizes similar workflows; timing is urgent. Monitor product releases."
   ]
  }
 }
