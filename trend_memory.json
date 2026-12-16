@@ -1,158 +1,4 @@
 {
- "Agent-native architectures (Motif vs traditional BIM)": {
-  "stream": "aidan",
-  "last_seen": "2026-10-15",
-  "seen_dates": [
-   "2026-10-15"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "Market shift toward agent-first design, direct competitor pressure"
-  ]
- },
- "MCP metadata & tool selection": {
-  "stream": "aidan",
-  "last_seen": "2026-10-15",
-  "seen_dates": [
-   "2026-10-15"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "Critical for orchestration layer; affects AIDAN AI Assistant accuracy"
-  ]
- },
- "Cost-efficient inference: LLM→SLM distillation": {
-  "stream": "aidan",
-  "last_seen": "2026-10-15",
-  "seen_dates": [
-   "2026-10-15"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "Direct path to AWS cost reduction; Qwen/DeepSeek fit"
-  ]
- },
- "AI sycophancy in healthcare/caregiver contexts": {
-  "stream": "maya",
-  "last_seen": "2026-10-15",
-  "seen_dates": [
-   "2026-10-15"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "КРИТИЧНО"
-  ],
-  "notes": [
-   "Safety obligation for mental-health-adjacent systems"
-  ]
- },
- "Multilevel memory & personalization for AI companions": {
-  "stream": "maya",
-  "last_seen": "2026-10-15",
-  "seen_dates": [
-   "2026-10-15"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "Psychological grounding + safety; needed for retention & evidence"
-  ]
- },
- "Streaming voice & tool cancellation": {
-  "stream": "maya",
-  "last_seen": "2026-10-15",
-  "seen_dates": [
-   "2026-10-15"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "СРЕДНИЙ"
-  ],
-  "notes": [
-   "Future voice feature risk; irreversible actions in voice context"
-  ]
- },
- "Agent Runtime Safety & Intervention": {
-  "stream": "aidan",
-  "last_seen": "2026-10-16",
-  "seen_dates": [
-   "2026-10-16"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "ARIA, StepSafe, RAC — методы для безопасной работы агентов в constraints-governed задачах (BIM, engineering). Критично для reliability clash-detection и Revit AI."
-  ]
- },
- "Agent Memory Evolution & Adaptation": {
-  "stream": "aidan",
-  "last_seen": "2026-10-16",
-  "seen_dates": [
-   "2026-10-16"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "MemComposer, MemScope, AiO-Mem — adaptive memory для агентов. Прямая применимость к multi-turn BIM workflows и долгосрочным проектам."
-  ]
- },
- "Agent Safety for Vulnerable Users": {
-  "stream": "maya",
-  "last_seen": "2026-10-16",
-  "seen_dates": [
-   "2026-10-16"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "КРИТИЧНО"
-  ],
-  "notes": [
-   "StepSafe, CNRF — early intervention и risk calibration. Mental-health companion требует step-level safety, не просто post-hoc filtering."
-  ]
- },
- "Constraint-Satisfied Task Execution": {
-  "stream": "aidan",
-  "last_seen": "2026-10-16",
-  "seen_dates": [
-   "2026-10-16"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "RAC, IneqAgent — гарантированное выполнение constraint-governed tasks. Для BIM: параметрические правила, нормы, сметы."
-  ]
- },
- "Agent Evaluation in Dynamic Environments": {
-  "stream": "aidan",
-  "last_seen": "2026-10-16",
-  "seen_dates": [
-   "2026-10-16"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "СРЕДНИЙ"
-  ],
-  "notes": [
-   "RealtimeBench, AlphaDiana — оценка агентов под real-time constraints. Для scan-to-BIM, live clash detection требуется быстрое решение."
-  ]
- },
  "Autodesk AI Assistant": {
   "stream": "aidan",
   "last_seen": "2026-10-17",
@@ -999,7 +845,7 @@
   "seen_dates": [
    "2026-11-14"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1013,7 +859,7 @@
   "seen_dates": [
    "2026-11-14"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1027,7 +873,7 @@
   "seen_dates": [
    "2026-11-14"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -1041,7 +887,7 @@
   "seen_dates": [
    "2026-11-14"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
