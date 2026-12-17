@@ -1,46 +1,4 @@
 {
- "Autodesk AI Assistant": {
-  "stream": "aidan",
-  "last_seen": "2026-10-17",
-  "seen_dates": [
-   "2026-10-17"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "Конкурент усиливает AI в Revit; AIDAN должен четко позиционировать свои преимущества и ускорить commercialization Revit AI"
-  ]
- },
- "Local AI inference (NVIDIA RTX Spark)": {
-  "stream": "aidan",
-  "last_seen": "2026-10-17",
-  "seen_dates": [
-   "2026-10-17"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "СРЕДНИЙ"
-  ],
-  "notes": [
-   "Возможность снизить облачные затраты и зависимость от API; нужна оценка совместимости с MCP и открытыми моделями"
-  ]
- },
- "AI orchestration infrastructure": {
-  "stream": "aidan",
-  "last_seen": "2026-10-17",
-  "seen_dates": [
-   "2026-10-17"
-  ],
-  "count_30d": 0,
-  "priority_history": [
-   "ВЫСОКИЙ"
-  ],
-  "notes": [
-   "Тренд идет в сторону integrated assistants, которые сами планируют и координируют задачи; это в AIDAN roadmap как critical (AI orchestration layer)"
-  ]
- },
  "Local model efficiency (Mamba-2, CUDA)": {
   "stream": "aidan",
   "last_seen": "2026-10-20",
