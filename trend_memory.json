@@ -860,7 +860,7 @@
    "2026-11-17",
    "2026-12-05"
   ],
-  "count_30d": 2,
+  "count_30d": 1,
   "priority_history": [
    "ВЫСОКИЙ",
    "ВЫСОКИЙ"
@@ -876,7 +876,7 @@
   "seen_dates": [
    "2026-11-17"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -890,7 +890,7 @@
   "seen_dates": [
    "2026-11-17"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
@@ -904,7 +904,7 @@
   "seen_dates": [
    "2026-11-17"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
@@ -1750,6 +1750,90 @@
   ],
   "notes": [
    "US competitor monetizes similar workflows; timing is urgent. Monitor product releases."
+  ]
+ },
+ "Agent Memory & Revocation Safety": {
+  "stream": "both",
+  "last_seen": "2026-12-18",
+  "seen_dates": [
+   "2026-12-18"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "КРИТИЧНО"
+  ],
+  "notes": [
+   "Three independent papers on agent memory failures in long-term contexts; critical for MAYA (health safety), relevant for AIDAN (BIM data integrity)"
+  ]
+ },
+ "LLM-Based Generative Design in AEC": {
+  "stream": "aidan",
+  "last_seen": "2026-12-18",
+  "seen_dates": [
+   "2026-12-18"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "CircuPlan + MDOBench show LLM agents can handle architectural constraints; direct roadmap relevance for concept generation"
+  ]
+ },
+ "Agent Reliability Under Resource Constraints": {
+  "stream": "aidan",
+  "last_seen": "2026-12-18",
+  "seen_dates": [
+   "2026-12-18"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "LACE, Activation Steering reliability; critical for cost-optimized AIDAN infra and Revit AI deployment"
+  ]
+ },
+ "Evidence-Grounded AI in Wellbeing": {
+  "stream": "maya",
+  "last_seen": "2026-12-18",
+  "seen_dates": [
+   "2026-12-18"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "КРИТИЧНО"
+  ],
+  "notes": [
+   "EviMem + Causal Health Agent establish patterns for safety-critical memory; must-implement for MAYA credibility"
+  ]
+ },
+ "Voice & Prosody-Aware Agents": {
+  "stream": "maya",
+  "last_seen": "2026-12-18",
+  "seen_dates": [
+   "2026-12-18"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "DECIDE benchmark; relevant for future MAYA voice companion feature"
+  ]
+ },
+ "Guardrail Systems for Production Agents": {
+  "stream": "both",
+  "last_seen": "2026-12-18",
+  "seen_dates": [
+   "2026-12-18"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "NebulaGuard pattern applicable to both AIDAN (BIM model safety) and MAYA (user safety)"
   ]
  }
 }
