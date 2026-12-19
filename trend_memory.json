@@ -918,7 +918,7 @@
   "seen_dates": [
    "2026-11-18"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "КРИТИЧНО"
   ],
@@ -932,7 +932,7 @@
   "seen_dates": [
    "2026-11-18"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "ВЫСОКИЙ"
   ],
@@ -946,7 +946,7 @@
   "seen_dates": [
    "2026-11-18"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
@@ -960,7 +960,7 @@
   "seen_dates": [
    "2026-11-18"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
@@ -974,7 +974,7 @@
   "seen_dates": [
    "2026-11-18"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
@@ -1834,6 +1834,62 @@
   ],
   "notes": [
    "NebulaGuard pattern applicable to both AIDAN (BIM model safety) and MAYA (user safety)"
+  ]
+ },
+ "AI Agent Oversight and Safety": {
+  "stream": "both",
+  "last_seen": "2026-12-19",
+  "seen_dates": [
+   "2026-12-19"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "КРИТИЧНО"
+  ],
+  "notes": [
+   "OpenAI shows how to track/control autonomous agent decisions; essential for AIDAN orchestration and MAYA harm prevention"
+  ]
+ },
+ "Self-hosted LLM optimization": {
+  "stream": "aidan",
+  "last_seen": "2026-12-19",
+  "seen_dates": [
+   "2026-12-19"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Container-based inference engines reduce cost per token; evaluate vs Google Gemini API"
+  ]
+ },
+ "Intelligent UI / Adaptive Response Format": {
+  "stream": "both",
+  "last_seen": "2026-12-19",
+  "seen_dates": [
+   "2026-12-19"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Render AI responses as interactive components; AIDAN: 3D clash visualization; MAYA: personalized companion interface"
+  ]
+ },
+ "Duplex Video Interaction": {
+  "stream": "maya",
+  "last_seen": "2026-12-19",
+  "seen_dates": [
+   "2026-12-19"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "НИЗКИЙ"
+  ],
+  "notes": [
+   "Full-duplex video chat not critical for mindfulness companion; monitor for edge cases only"
   ]
  }
 }
