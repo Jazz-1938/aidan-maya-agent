@@ -918,7 +918,7 @@
   "seen_dates": [
    "2026-11-20"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "СРЕДНИЙ"
   ],
@@ -932,7 +932,7 @@
   "seen_dates": [
    "2026-11-20"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "НИЗКИЙ"
   ],
@@ -946,7 +946,7 @@
   "seen_dates": [
    "2026-11-20"
   ],
-  "count_30d": 1,
+  "count_30d": 0,
   "priority_history": [
    "НИЗКИЙ"
   ],
@@ -1820,6 +1820,76 @@
   ],
   "notes": [
    "Full-duplex video chat not critical for mindfulness companion; monitor for edge cases only"
+  ]
+ },
+ "Agent Control & Safety": {
+  "stream": "aidan",
+  "last_seen": "2026-12-21",
+  "seen_dates": [
+   "2026-12-21"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "NOCA, DuoGate, Argus define new patterns for orchestrated agents with runtime constraints. Directly applicable to Revit AI and clash-detection workflows."
+  ]
+ },
+ "Memory & Long-Horizon Coordination": {
+  "stream": "aidan",
+  "last_seen": "2026-12-21",
+  "seen_dates": [
+   "2026-12-21"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Amnesic Orchestration + CONCORD show that selective memory beats naive context expansion. Critical for cost control at scale."
+  ]
+ },
+ "Affective AI & Personalization": {
+  "stream": "maya",
+  "last_seen": "2026-12-21",
+  "seen_dates": [
+   "2026-12-21"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "AffectLedger + Consilient Persona Induction define architectures for emotional context preservation. Essential for companion reliability."
+  ]
+ },
+ "Safety in Vulnerable Contexts": {
+  "stream": "maya",
+  "last_seen": "2026-12-21",
+  "seen_dates": [
+   "2026-12-21"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "SafeDarwin + ethical guardrails required. Mental-health use-case demands over-refuse prevention + harm mitigation."
+  ]
+ },
+ "LLM Governance & Policy-to-Code": {
+  "stream": "aidan",
+  "last_seen": "2026-12-21",
+  "seen_dates": [
+   "2026-12-21"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "Natural language governance compilation emerging. Relevant for BIM compliance & automation rules, but tooling still early."
   ]
  }
 }
