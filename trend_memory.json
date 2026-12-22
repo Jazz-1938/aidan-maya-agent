@@ -1891,5 +1891,61 @@
   "notes": [
    "Natural language governance compilation emerging. Relevant for BIM compliance & automation rules, but tooling still early."
   ]
+ },
+ "Local AI on edge devices": {
+  "stream": "aidan",
+  "last_seen": "2026-12-22",
+  "seen_dates": [
+   "2026-12-22"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "LFM3+DFlash2 показывает, что мощные модели теперь работают на ноутбуках; критично для распределённой BIM-инфры и дешевизны"
+  ]
+ },
+ "Cognitive Reappraisal & perspective-taking": {
+  "stream": "maya",
+  "last_seen": "2026-12-22",
+  "seen_dates": [
+   "2026-12-22"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Клинически подтверждённая техника для управления гневом; готовый паттерн для companion-экспертизы"
+  ]
+ },
+ "Agentic orchestration on constrained hardware": {
+  "stream": "aidan",
+  "last_seen": "2026-12-22",
+  "seen_dates": [
+   "2026-12-22"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "СРЕДНИЙ"
+  ],
+  "notes": [
+   "Jetson/Isaac показывают путь для future digital twins; отложить до Q2"
+  ]
+ },
+ "MCP ecosystem churn": {
+  "stream": "aidan",
+  "last_seen": "2026-12-22",
+  "seen_dates": [
+   "2026-12-22"
+  ],
+  "count_30d": 1,
+  "priority_history": [
+   "ВЫСОКИЙ"
+  ],
+  "notes": [
+   "Revit AI критически зависит от MCP; OpenAI/Anthropic обновляют еженедельно — требует постоянного мониторинга"
+  ]
  }
 }
